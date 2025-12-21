@@ -18,6 +18,7 @@ Patch5:		dev86-0.16.21-clang.patch
 ExclusiveArch:	%{ix86} ppc x86_64 znver1 %{arm}
 Provides:	bin86
 
+BuildRequires:	make
 %description
 The dev86 package provides an assembler and linker for real mode 80x86
 instructions. You'll need to have this package installed in order to
