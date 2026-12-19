@@ -45,13 +45,13 @@ a kernel.
 
 %prep
 %setup -q
-%patch0 -p1 -b .noelks
+%patch 0 -p1 -b .noelks
 %if "%_lib" == "lib64"
-%patch1 -p1 -b .64bit
+%patch 1 -p1 -b .64bit
 %endif
-%patch2 -p1 -b .nostrip
-%patch4 -p1 -b .long
-%patch5 -p1 -b .clang
+%patch 2 -p1 -b .nostrip
+%patch 4 -p1 -b .long
+%patch 5 -p1 -b .clang
 
 %build
 # the main makefile doesn't allow parallel build
